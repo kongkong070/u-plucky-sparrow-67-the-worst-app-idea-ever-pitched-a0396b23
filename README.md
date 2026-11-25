@@ -1,8 +1,8 @@
 # The Worst App Idea Ever Pitched
 
-![competition](https://make.fun/badge/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23.svg)
-![rank](https://make.fun/badge/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23/kongkong070/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23/rank.svg)
-![reward](https://make.fun/badge/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23/kongkong070/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23/reward.svg)
+[![make.fun](https://make.fun/badge/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23.svg)](https://make.fun/bounty/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23.svg)
+[![rank](https://make.fun/badge/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23/kongkong070/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23/rank.svg)](https://make.fun/bounty/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23)
+[![reward](https://make.fun/badge/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23/kongkong070/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23/reward.svg)](https://make.fun/bounty/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23)
 
 Entry for [u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23](https://make.fun/c/u-plucky-sparrow-67-the-worst-app-idea-ever-pitched-a0396b23) — one sentence, 236 characters, pitching the worst, most useless app imaginable:
 
